@@ -1,9 +1,10 @@
+import os
 import requests
 import json
 
 ############ Telegram functions Start###########
 
-TOKEN = "***REMOVED***"
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 URL = "https://api.telegram.org/bot{}/".format(TOKEN)
 
 headers = {"Accept": "application/json"}
